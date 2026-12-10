@@ -16,10 +16,10 @@
   },
   "devDependencies": {
     "@aip/config-ts": "workspace:*",
-    "@tanstack/react-query": "^5.107.1",
-    "@types/react": "^19.3.0",
+    "@tanstack/react-query": "^5.108.6",
+    "@types/react": "^19.3.3",
     "openapi-typescript": "^7.13.0",
-    "orval": "^8.47.0",
+    "orval": "^8.52.0",
     "react": "^19.3.1",
     "typescript": "~6.0.3"
   },
