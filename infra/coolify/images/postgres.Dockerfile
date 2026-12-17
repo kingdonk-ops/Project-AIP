@@ -3,7 +3,7 @@
 # directory on the server), so every file the stack needs is built into an image instead.
 # Build from the repository root:
 #   docker build -f infra/coolify/images/postgres.Dockerfile -t aip-postgres-demo .
-FROM pgvector/pgvector:0.8.7-pg16-bookworm
+FROM pgvector/pgvector:1.0.0-pg16-bookworm
 
 # SECURITY-11 Part C: the deploy Trivy-scans this image. Take the Debian security fixes the base
 # image lags behind on, and drop gosu (an old Go build the entrypoint only uses to step down from
